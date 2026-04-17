@@ -1297,7 +1297,11 @@ sha256sum -c checksums.txt
 - Circuit prebuilding
 
 ---
+## Download
+- Whitepaper : https://hackie-techie.com/Whitepaper%20EchoZero.pdf
+- Download Link : https://hackie-techie.com
 
+---
 ## Troubleshooting
 
 ### Common Issues
